@@ -1,6 +1,6 @@
 Welcome to the log4cplus wiki!
 
-Currently used GPG key is the following:
+The key used to sign distribution files is the following:
 
 ```
 -----BEGIN PGP PUBLIC KEY BLOCK-----
