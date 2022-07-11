@@ -3,6 +3,15 @@ Welcome to the log4cplus wiki!
 The key used to sign distribution files is the following:
 
 ```
+sec   ed25519/04B89D51DFE5A215 2017-11-04 [SC] [expires: 2023-04-28]
+      E406292F7D08BBB00846131404B89D51DFE5A215
+uid                 [ultimate] Václav Haisman <vhaisman@gmail.com>
+uid                 [ultimate] Václav Haisman <wilx@users.sourceforge.net>
+ssb   nistp384/8C38596A0EDC9977 2022-04-28 [S] [expires: 2023-04-28]
+ssb   nistp521/A8A8895165A2EF51 2022-04-28 [E] [expires: 2023-04-28]
+```
+
+```
 -----BEGIN PGP PUBLIC KEY BLOCK-----
 
 mDMEWf3f1RYJKwYBBAHaRw8BAQdA+8IStMkkgNpf51nGCCVfGgaiznOp+xPcQtrf
