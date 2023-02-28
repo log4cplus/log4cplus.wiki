@@ -1,11 +1,8 @@
 # log4cplus
 
-![log4cplus logo](https://log4cplus.sourceforge.io/log4cplus.svg)
+![log4cplus logo](https://log4cplus.github.io/log4cplus.svg)
 
 Welcome to the log4cplus project!
-
-[TOC]
-
 
 ## Summary
 
