@@ -10,7 +10,7 @@ Welcome to the log4cplus project!
 
 If you want to get help with log4cplus use or compilation or if you have any other problem with it, please use the [tracker](https://github.com/log4cplus/log4cplus/issues) or the [log4cplus-devel](https://lists.sourceforge.net/lists/listinfo/log4cplus-devel) mailing list.
 
-If you want to contribute changes to log4cplus, please see the [Development wiki page](Development) for more information.
+If you want to contribute changes to log4cplus, please see the [Development wiki page](https://github.com/log4cplus/log4cplus/wiki/Development) for more information.
 
 
 ## Download
