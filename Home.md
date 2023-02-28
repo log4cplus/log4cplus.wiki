@@ -37,5 +37,4 @@ The aim of this project is to develop log4j-like logging framework for use in (p
 
 -   [CodeProject log4cplus article](http://www.codeproject.com/KB/cpp/Log4cplus.aspx) about log4cplus 1.0.2.
 -   [log4j introduction](https://logging.apache.org/log4j/1.2/manual.html) to basic concepts which are similar or same as log4cplus.
--   [log4cplus Travis CI](https://sourceforge.net/p/log4cplus/travis-ci/)
--   [log4cplus on GitHub](https://github.com/log4cplus/log4cplus)
+-   [log4cplus on SourceForge](https://sourceforge.net/p/log4cplus)
