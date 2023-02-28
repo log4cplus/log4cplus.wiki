@@ -1,5 +1,3 @@
-# Release Procedure
-
 This describes log4cplus release procedure:
 
  1. Update `ChangeLog` file with worthy changes.
