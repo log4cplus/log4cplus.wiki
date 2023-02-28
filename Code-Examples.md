@@ -1,6 +1,6 @@
 # Hello World
 
-Here is a minimal [log4cplus](https://sourceforge.net/projects/log4cplus/) example for [log4cplus](https://sourceforge.net/projects/log4cplus/) version 2.0 and later:
+Here is a minimal [log4cplus](https://github.com/log4cplus/log4cplus/) example for [log4cplus](https://github.com/log4cplus/log4cplus/) version 2.0 and later:
 
 ```cpp
 #include <log4cplus/logger.h>
@@ -54,11 +54,11 @@ This header declares `Initializer` class.
 log4cplus::Initializer initializer;
 ```
 
-Instantiating the `Initializer` class internally initializes [log4cplus](https://sourceforge.net/projects/log4cplus/).
+Instantiating the `Initializer` class internally initializes [log4cplus](https://github.com/log4cplus/log4cplus/).
 
-The `Initializer` class also maintains a reference count. The class can be instantiated multiple times. When this reference count reaches zero, after the last instance of `Initializer` is destroyed, it shuts down [log4cplus](https://sourceforge.net/projects/log4cplus/) internals. Currently, after [log4cplus](https://sourceforge.net/projects/log4cplus/) is deinitialized, it cannot be re-initialized.
+The `Initializer` class also maintains a reference count. The class can be instantiated multiple times. When this reference count reaches zero, after the last instance of `Initializer` is destroyed, it shuts down [log4cplus](https://github.com/log4cplus/log4cplus/) internals. Currently, after [log4cplus](https://github.com/log4cplus/log4cplus/) is deinitialized, it cannot be re-initialized.
 
-[log4cplus](https://sourceforge.net/projects/log4cplus/) tries to use some other methods of shutting down its internals. However, that means that it ***cannot be used after `main()` exits***.
+[log4cplus](https://github.com/log4cplus/log4cplus/) tries to use some other methods of shutting down its internals. However, that means that it ***cannot be used after `main()` exits***.
 
 ```cpp
 log4cplus::BasicConfigurator config;
@@ -88,13 +88,13 @@ Internally, this macro uses C++ string stream to format the *Hello, World!* mess
 
 ## Initialization
 
-In most cases, [log4cplus](https://sourceforge.net/projects/log4cplus/) is initialized before `main()` is executed. However, depending on compiler, platform, run time libraries and how log4cplus is linked to, it is possible it will not be initialized automatically. This is why initializing [log4cplus](https://sourceforge.net/projects/log4cplus/) on top of `main()` is a good rule of thumb.
+In most cases, [log4cplus](https://github.com/log4cplus/log4cplus/) is initialized before `main()` is executed. However, depending on compiler, platform, run time libraries and how log4cplus is linked to, it is possible it will not be initialized automatically. This is why initializing [log4cplus](https://github.com/log4cplus/log4cplus/) on top of `main()` is a good rule of thumb.
 
-As the previous code example shows, initialization of [log4cplus](https://sourceforge.net/projects/log4cplus/) is done by instantiation of `log4cplus::Initializer` class. This is true for [log4cplus](https://sourceforge.net/projects/log4cplus/) versions 2.0 and later. In previous versions, instead of instantiating this class (the header `log4cplus/initializer.h` and the class do not exist there), call to function `log4cplus::initialize()` is used.
+As the previous code example shows, initialization of [log4cplus](https://github.com/log4cplus/log4cplus/) is done by instantiation of `log4cplus::Initializer` class. This is true for [log4cplus](https://github.com/log4cplus/log4cplus/) versions 2.0 and later. In previous versions, instead of instantiating this class (the header `log4cplus/initializer.h` and the class do not exist there), call to function `log4cplus::initialize()` is used.
 
 ## Deinitialization
 
-[log4cplus](https://sourceforge.net/projects/log4cplus/) tries to deinitialize itself and free all of its allocated resources after `main()` exits. However, again, depending on compiler, platform and run time libraries, it might not be possible. This is why proper deinitialization is *necessary*.
+[log4cplus](https://github.com/log4cplus/log4cplus/) tries to deinitialize itself and free all of its allocated resources after `main()` exits. However, again, depending on compiler, platform and run time libraries, it might not be possible. This is why proper deinitialization is *necessary*.
 
 In version 2.0 and later, it is done by the last instance of `log4cplus::Initializer` class and its destructor. In previous versions, calling `Logger::shutdown()` was the proper shutdown method.
 
@@ -269,4 +269,4 @@ The code prints fewer and fewer messages as the log level threshold is being ris
 
 # More examples
 
-See sources in [`tests/`](https://github.com/log4cplus/log4cplus/tree/master/tests) directory in source distribution for more examples of log4cplus usage.
+See sources in [`tests/`](https://github.com/log4cplus/log4cplus/tree/master/tests) directory in source distribution for more examples of [log4cplus](https://github.com/log4cplus/log4cplus/) usage.
