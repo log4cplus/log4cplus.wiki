@@ -21,7 +21,9 @@ Download current releases from [GitHub](https://github.com/log4cplus/log4cplus/r
 
 See Doxygen generated [log4cplus API documentation](https://log4cplus.github.io/log4cplus/#documentation) for current stable release.
 
-See [README.md](https://github.com/log4cplus/log4cplus#configure-script-options) for documentation of `configure` script options and portability related notes. [Release](wiki:Release) procedure is documented in `docs/release.txt`.
+See [README.md](https://github.com/log4cplus/log4cplus#configure-script-options) for documentation of `configure` script options and portability related notes.
+
+[Release](wiki:Release) procedure is documented in `docs/release.txt`.
 
 If you are looking for sample code to show you have to use log4cplus, go to [code examples](CodeExamples).
 
