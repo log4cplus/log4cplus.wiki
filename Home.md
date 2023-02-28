@@ -23,7 +23,7 @@ See Doxygen generated [log4cplus API documentation](https://log4cplus.github.io/
 
 See [README.md](https://github.com/log4cplus/log4cplus#configure-script-options) for documentation of `configure` script options and portability related notes.
 
-[Release](wiki:Release) procedure is documented in `docs/release.txt`.
+[Release procedure](https://github.com/log4cplus/log4cplus/wiki/Release-Procedure) is documented in `docs/release.txt`.
 
 If you are looking for sample code to show you have to use log4cplus, go to [code examples](CodeExamples).
 
