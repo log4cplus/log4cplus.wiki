@@ -25,7 +25,7 @@ See [README.md](https://github.com/log4cplus/log4cplus#configure-script-options)
 
 [Release procedure](https://github.com/log4cplus/log4cplus/wiki/Release-Procedure) is documented in `docs/release.txt`.
 
-If you are looking for sample code to show you have to use log4cplus, go to [code examples](CodeExamples).
+If you are looking for sample code to show you have to use log4cplus, go to [code examples](https://github.com/log4cplus/log4cplus/wiki/Code-Examples).
 
 
 ## Mission statement
