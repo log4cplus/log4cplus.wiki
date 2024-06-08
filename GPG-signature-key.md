@@ -1,12 +1,12 @@
 The key used to sign distribution files is the following:
 
 ```
-pub   ed25519 2017-11-04 [SC] [expires: 2024-05-30]
+pub   ed25519 2017-11-04 [SC]
       E406292F7D08BBB00846131404B89D51DFE5A215
 uid           [ultimate] Václav Haisman <vhaisman@gmail.com>
 uid           [ultimate] Václav Haisman <wilx@users.sourceforge.net>
-sub   nistp521 2023-05-31 [S] [expires: 2024-05-30]
-sub   cv25519 2023-05-31 [E] [expires: 2024-05-30]
+sub   nistp521 2024-06-08 [S] [expires: 2025-06-08]
+sub   cv25519 2024-06-08 [E] [expires: 2025-06-08]
 ```
 
 ```
