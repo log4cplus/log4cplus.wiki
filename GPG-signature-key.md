@@ -7,6 +7,8 @@ uid           [ultimate] Václav Haisman <vhaisman@gmail.com>
 uid           [ultimate] Václav Haisman <wilx@users.sourceforge.net>
 sub   nistp521 2024-06-08 [S] [expires: 2025-06-08]
 sub   cv25519 2024-06-08 [E] [expires: 2025-06-08]
+sub   ed448 2025-04-05 [S] [expires: 2026-05-10]
+sub   brainpoolP512r1 2025-04-05 [E] [expires: 2026-05-10]
 ```
 
 ```
@@ -121,8 +123,20 @@ AmMHTP0d5bEg+Ep1H0hcHtbvTWPqwn4sFNt7F8UBAM/Dk0DtQEZ7yajRTcTJAOVT
 eozU2oEpLL5hgz69V3Dd6mr/pypXAwEIB4h+BBgWCAAmFiEE5AYpL30Iu7AIRhMU
 BLidUd/lohUFAmZkXeACGwwFCQHhM4AACgkQBLidUd/lohWf4wD/YqcOpsfW2njZ
 uT3Ksn+4w/IPa5dmL8tb5OQM5KLrSXcBAJrRDuDE4PBeMt8jTAvm7ecjF07c/dNi
-wfUub+lraTwA
-=XRXD
+wfUub+lraTwAuEkFZ/EyJhYAAAA/AytlcQHIoTSx+g5dgrxKIh3li8UCFIyJflVl
+nYwsiPKRZ/f20IpaTxUAENhKZHgGsBQXAEepBei+7erA4qkAiQEpBBgWCgAmFiEE
+5AYpL30Iu7AIRhMUBLidUd/lohUFAmfxMiYCGwIFCQIPWAAAtQkQBLidUd/lohWq
+IAUZFgoAKSIhBXuNNTPx3RhSBHOah7PyKYWjI7Twg/yKvzoIVt5F73HiBQJn8TIm
+AAC4FwHHZKKJkR9cFadJ6+/Cb5eLwjIhjuBeVjASWAyWR1MqFmDALdp6vV9vkBwg
+Dxgd6WOGlHk1B4JBOD+AAcijzfjkwq0OJiM3qt5WDpy0iTfUEMc1kDNuRvJXVps5
+OB0EK2e746RKGuV/zuq0CSTvXo1H2Y5PHQC4KQD/ZrlWQRp7GRgTwmGW1mZvNN0F
+j5vUuDMP0KUM+JSTkRIBAINva52k1KFad++A5rNEIB/hOYxfYYeGPGNz32C+uRkB
+uJcEZ/EzIhIJKyQDAwIIAQENBAMEUuytK3qZwTZTjx33vsaIq2yIUY81fni4Wrxj
+ZhDZGOtLSCVU+7K0HcWkBjheE1hDNyNU0v7EdXzznxIXlRO5GlEwRbw76pslotDu
+nyA/6Ac53OhPd+r9hG+PucLR7DUZE2FsmutVnFJjon3hzxlKmZH0ng8NzDW+amEs
+TvJUrvwDAQoJiH4EGBYKACYWIQTkBikvfQi7sAhGExQEuJ1R3+WiFQUCZ/EzIgIb
+DAUJAg9YAAAKCRAEuJ1R3+WiFQPBAQCYe2BEnexiMD3DVxWd1mjj1stoGeGO8Sby
+5hoFIh05fgEAkPaTXjd1bm1mTl43G0R61mZgd+iweG51J5cn4SUpiA8=
+=auoK
 -----END PGP PUBLIC KEY BLOCK-----
 ```
-
